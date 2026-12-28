@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PetSimulator.Tests/PetSimulator.Tests.csproj" />
+  <Project Path="PetSimulator/PetSimulator.csproj" />
+</Solution>

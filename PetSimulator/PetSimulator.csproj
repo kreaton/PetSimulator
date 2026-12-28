@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Product>PET Simulator</Product>
+    <AssemblyTitle>PET Simulator</AssemblyTitle>
+    <Description>A Commodore PET with BASIC that saves programs as text files.</Description>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="12.2.2" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.2" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.2" />
+    <!-- Keep this version in step with the vpk tool in .github/workflows/release.yml. -->
+    <PackageReference Include="Velopack" Version="1.3.39-g8d2844f" />
+    <AvaloniaResource Include="Assets/app.ico;Assets/app-256.png;Assets/bmc-button.png" />
+    <AvaloniaResource Include="../HOWTO.md" Link="Assets/HOWTO.md" />
+    <None Include="../LICENSE;../THIRD-PARTY-NOTICES.md;../HOWTO.md" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../samples/*.bas" Link="samples/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

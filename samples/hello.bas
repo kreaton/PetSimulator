@@ -1,0 +1,7 @@
+; The classic first program. Press F5 or type RUN.
+10 PRINT "{CLR}{DOWN}HELLO, WHAT IS YOUR NAME";
+20 INPUT N$
+30 PRINT "{DOWN}NICE TO MEET YOU, {RVS ON} ";N$;" {RVS OFF} ♥"
+40 FOR I=1 TO LEN(N$)
+50 PRINT TAB(I);MID$(N$,I)
+60 NEXT I
